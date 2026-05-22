@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="site.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.0/css/all.min.css">
+    <title>bilal boulanouar</title>
+</head>
+<body>
+    <header>
+        <a href="#" class="logo">BILAL</a>
+        <nav class="nav">
+            <a href="#compétences">Compétences</a>
+            <a href="#Projects">Projects</a>
+            <a href="#contact">Informations</a>
+            <a href="#services">Contact Us</a>
+        </nav>
+    </header>
+    <section class="main">
+        <div>
+            <h2>Hello,I'm Bilal<br><span>Website Developer</span></h2>
+            <a href="#Projects" class="main-btn">View my work</a>
+            <div class="social">
+                <a href="https://www.facebook.com/profile.php?id=100073335810487"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/y_rudeus/"><i class="fa-brands fa-instagram"></i></a>
+            </div> 
+        </div>
+    </section>
+    <section class="cards" id="compétences">
+        <h2 class="title">compétences</h2>
+        <div class="content">
+            <div class="card">
+                <div class="icon">
+                    <i class="fa-solid fa-globe"></i>
+                </div>
+                <div class="info"> 
+                    <h3>Creation Site Web</h3>
+                    <p>Creates solid architecture and ensures the security of the site.
+                        and shapes the customer'svision into functional and attractive digital reality.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="icon">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                </div>
+                <div class="info"> 
+                    <h3>Mobile Application</h3>
+                    <p>Develop applications for smaryphones or computers,desing attractive user interfaces,
+                        link applications to databases,improve application performance,implementdata security,
+                        devlop interactive functions,and follow the latest development techniques. </p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="icon">
+                    <i class="fa-solid fa-palette"></i>
+                </div>
+                <div class="info"> 
+                    <h3>Creative Design</h3>
+                    <p>Transform ideas into tangible forms, evoke emotions,solve problems through innovative
+                        solution,enhance user experiencescommunicate message effectively,and ultimately inspire
+                        and engage audiences in various fields such as art,technology,marketing,and more.</p>
+                </div>
+            </div>            
+        </div>
+    </section>
+    <section class="projects" id="Projects" style="background-color: #000016;">
+        <h2 class="title">Projects</h2>
+        <div class="content">
+            <div class="card">
+        <div class="info"> 
+            <h3>Salle GYM</h3>
+
+            <div class="gym-info">
+                <h4 class="gym-name">Anouar GYM</h4>
+                <p class="gym-desc">
+                    A modern fitness gym equipped with professional machines, free weights, and training zones. 
+                    Perfect for bodybuilding, cardio, and personal training sessions.
+                </p>
+            </div>
+            <a href="https://anouargym.free.nf/?i=1" class="more">Click to see</a>    
+        </div>
+    </div>
+    <div class="card">
+        <div class="info"> 
+            <h3>Fitness Food</h3>
+
+            <div class="gym-info">
+                <h4 class="gym-name">GYM Food</h4>
+            <p class="gym-desc">
+                Healthy meals designed for athletes and gym lovers. High protein, balanced nutrition, 
+                and meal plans to help you gain muscle or lose weight effectively.
+            </p>
+            </div>
+            <a href="https://gym-food.vercel.app/" class="more">Click to see</a>    
+        </div>
+    </div>
+    <div class="card">
+        <div class="info"> 
+            <h3>Vitrine Aluminium</h3>
+
+            <div class="gym-info">
+                <h4 class="gym-name">Ste Isma Extra Alum</h4>
+            <p class="gym-desc">
+                High-quality aluminium vitrines and windows with modern design, durability, 
+            and elegant finishing. Perfect for shops, houses, and commercial spaces.
+            </p>
+            </div>
+            <a href="https://ste-isma-extralum.vercel.app/" class="more">Click to see</a>    
+        </div>
+    </div>
+    </section>
+    <section class="cardes-contact" id="contact">
+        <h2 class="title">Let's Work Together</h2>
+        <div class="content">
+            <div class="card">
+                <div class="icon">
+                    <i class="fas fa-phone"></i>
+                </div>
+                <div class="info">
+                    <h3>Phone</h3>
+                    <p>+212779376812</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <div class="info">
+                    <h3>Email</h3>
+                    <p>bilalboulanouar4@.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<section class="contact-section" id="services">
+    <h2>Contact Us</h2>
+
+    <form onsubmit="sendToWhatsApp(); return false;" class="contact-form">
+
+        <input type="text" id="name" placeholder="Your Name" required>
+
+        <input type="email" id="email" placeholder="Your Email" required>
+
+        <textarea id="message" placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send via WhatsApp</button>
+
+    </form>
+</section>
+    <footer class="footer">
+    <p class="footer-text">
+        © 2026 Gym Food developed by 
+        <a href="https://bilal-boulanouar.vercel.app/" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="footer-link">
+            Boulanouar Bilal
+        </a>
+    </p>
+</footer>
+
+    <script>
+function sendToWhatsApp() {
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let message = document.getElementById("message").value;
+
+    let phoneNumber = "212779376812"; 
+
+    let url = "https://wa.me/" + phoneNumber + 
+        "?text=" +
+        "Name: " + name + "%0a" +
+        "Email: " + email + "%0a" +
+        "Message: " + message;
+
+    window.open(url, "_blank");
+}
+</script>
+</body>
+</html>
